@@ -1,11 +1,11 @@
 import React from 'react'
-import { Hero } from '../components/sections/Hero'
-import { ServicesPreview } from '../components/sections/ServicesPreview'
-import { HowItWorks } from '../components/sections/HowItWorks'
-import { Benefits } from '../components/sections/Benefits'
-import { Stats } from '../components/sections/Stats'
-import { Testimonials } from '../components/sections/Testimonials'
-import { CTABanner } from '../components/sections/CTABanner'
+import { Hero } from '../sections/Hero'
+import { ServicesPreview } from '../sections/ServicesPreview'
+import { HowItWorks } from '../sections/HowItWorks'
+import { Benefits } from '../sections/Benefits'
+import { Stats } from '../sections/Stats'
+import { Testimonials } from '../sections/Testimonials'
+import { CTABanner } from '../sections/CTABanner'
 export function Home() {
   return (
     <>

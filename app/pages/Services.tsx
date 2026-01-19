@@ -4,7 +4,7 @@ import { motion } from 'framer-motion'
 import { Shirt, Layers, Wind, Briefcase, Check } from 'lucide-react'
 import { Card } from '../components/ui/Card'
 import { Button } from '../components/ui/Button'
-import { CTABanner } from '../components/sections/CTABanner'
+import { CTABanner } from '../sections/CTABanner'
 const detailedServices = [
   {
     icon: <Shirt className="h-10 w-10 text-primary-500" />,

@@ -1,7 +1,7 @@
 import React from 'react'
 import { Link } from 'react-router-dom'
 import { motion } from 'framer-motion'
-import { Button } from '../ui/Button'
+import { Button } from '../components/ui/Button'
 import { ArrowRight, CheckCircle } from 'lucide-react'
 export function Hero() {
   return (

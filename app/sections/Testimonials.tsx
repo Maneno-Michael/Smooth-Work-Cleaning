@@ -1,7 +1,7 @@
 import React from 'react'
 import { motion } from 'framer-motion'
 import { Star } from 'lucide-react'
-import { Card } from '../ui/Card'
+import { Card } from '../components/ui/Card'
 const testimonials = [
   {
     name: 'Sarah Johnson',

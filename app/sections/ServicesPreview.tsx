@@ -2,8 +2,8 @@ import React from 'react'
 import { Link } from 'react-router-dom'
 import { motion } from 'framer-motion'
 import { Shirt, Layers, Wind, ArrowRight } from 'lucide-react'
-import { Card } from '../ui/Card'
-import { Button } from '../ui/Button'
+import { Card } from '../components/ui/Card'
+import { Button } from '../components/ui/Button'
 const services = [
   {
     icon: <Shirt className="h-8 w-8 text-primary-500" />,
