@@ -1,5 +1,6 @@
 import React, { useEffect, useState } from 'react'
-import { Link, useLocation } from 'react-router-dom'
+import { useLocation } from 'react-router-dom'
+import Link from 'next/link';
 import { Menu, X, Shirt } from 'lucide-react'
 import { motion, AnimatePresence } from 'framer-motion'
 import { Button } from './Button'
@@ -45,7 +46,7 @@ export function Navbar() {
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center">
-          <Link to="/" className="flex items-center space-x-2 group">
+          <Link href="/" className="flex items-center space-x-2 group">
             <div className="bg-primary-500 p-2 rounded-lg text-white group-hover:bg-primary-600 transition-colors">
               <Shirt className="h-6 w-6" />
             </div>
@@ -60,13 +61,13 @@ export function Navbar() {
             {navLinks.map((link) => (
               <Link
                 key={link.name}
-                to={link.path}
+                href={link.path}
                 className={`text-sm font-medium transition-colors hover:text-primary-500 ${isActive(link.path) ? 'text-primary-600' : 'text-gray-600'}`}
               >
                 {link.name}
               </Link>
             ))}
-            <Link to="/booking">
+            <Link href="/booking">
               <Button size="sm">Schedule Pickup</Button>
             </Link>
           </div>
@@ -102,14 +103,14 @@ export function Navbar() {
               {navLinks.map((link) => (
                 <Link
                   key={link.name}
-                  to={link.path}
+                  href={link.path}
                   className={`block px-3 py-3 rounded-lg text-base font-medium ${isActive(link.path) ? 'bg-primary-50 text-primary-600' : 'text-gray-600 hover:bg-gray-50'}`}
                 >
                   {link.name}
                 </Link>
               ))}
               <div className="pt-4 px-3">
-                <Link to="/booking" className="block w-full">
+                <Link href="/booking" className="block w-full">
                   <Button className="w-full">Schedule Pickup</Button>
                 </Link>
               </div>
