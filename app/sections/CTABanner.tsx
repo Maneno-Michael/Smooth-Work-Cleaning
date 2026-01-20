@@ -1,5 +1,8 @@
+'use client'
+
 import React from 'react'
-import { Link } from 'react-router-dom'
+// import { Link } from 'react-router-dom'
+import Link from 'next/link'
 import { Button } from '../components/ui/Button'
 export function CTABanner() {
   return (
@@ -18,7 +21,7 @@ export function CTABanner() {
               Experience the freedom of a laundry-free life.
             </p>
             <div className="flex flex-col sm:flex-row justify-center gap-4">
-              <Link to="/booking">
+              <Link href="/booking">
                 <Button
                   size="lg"
                   className="bg-white text-primary-600 hover:bg-gray-50 border-none w-full sm:w-auto"
@@ -26,7 +29,7 @@ export function CTABanner() {
                   Schedule Pickup
                 </Button>
               </Link>
-              <Link to="/contact">
+              <Link href="/contact">
                 <Button
                   size="lg"
                   variant="outline"

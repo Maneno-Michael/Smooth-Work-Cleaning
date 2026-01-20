@@ -1,5 +1,8 @@
+'use client' 
+
 import React from 'react'
-import { Link } from 'react-router-dom'
+// import { Link } from 'react-router-dom'
+import Link from 'next/link'
 import { motion } from 'framer-motion'
 import { Button } from '../components/ui/Button'
 import { ArrowRight, CheckCircle } from 'lucide-react'
@@ -44,7 +47,7 @@ export function Hero() {
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4 mb-10">
-              <Link to="/booking">
+              <Link href="/booking">
                 <Button
                   size="lg"
                   rightIcon={<ArrowRight className="h-5 w-5" />}
@@ -52,7 +55,7 @@ export function Hero() {
                   Schedule Pickup
                 </Button>
               </Link>
-              <Link to="/services">
+              <Link href="/services">
                 <Button variant="secondary" size="lg">
                   View Services
                 </Button>

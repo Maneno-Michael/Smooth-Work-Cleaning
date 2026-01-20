@@ -1,5 +1,8 @@
+'use client'
+
 import React from 'react'
-import { Link } from 'react-router-dom'
+// import { Link } from 'react-router-dom'
+import Link from 'next/link';
 import { motion } from 'framer-motion'
 import { Shirt, Layers, Wind, Briefcase, Check } from 'lucide-react'
 import { Card } from '../components/ui/Card'
@@ -143,7 +146,7 @@ export function Services() {
                   ))}
                 </div>
 
-                <Link to="/booking" className="block">
+                <Link href="/booking" className="block">
                   <Button className="w-full">Book {service.title}</Button>
                 </Link>
               </Card>

@@ -1,5 +1,8 @@
+'use client'
+
 import React, { useEffect, useState } from 'react'
-import { useLocation } from 'react-router-dom'
+// import { useLocation } from 'react-router-dom'
+import { usePathname } from 'next/navigation'
 import Link from 'next/link';
 import { Menu, X, Shirt } from 'lucide-react'
 import { motion, AnimatePresence } from 'framer-motion'
@@ -7,7 +10,9 @@ import { Button } from './Button'
 export function Navbar() {
   const [isOpen, setIsOpen] = useState(false)
   const [scrolled, setScrolled] = useState(false)
-  const location = useLocation()
+  const pathname = usePathname()
+//   const location = useLocation()
+
   useEffect(() => {
     const handleScroll = () => {
       setScrolled(window.scrollY > 20)
@@ -17,7 +22,7 @@ export function Navbar() {
   }, [])
   useEffect(() => {
     setIsOpen(false)
-  }, [location])
+  }, [pathname])
   const navLinks = [
     {
       name: 'Home',
@@ -37,8 +42,8 @@ export function Navbar() {
     },
   ]
   const isActive = (path: string) => {
-    if (path === '/' && location.pathname !== '/') return false
-    return location.pathname.startsWith(path)
+    if (path === '/' && pathname !== '/') return false
+    return pathname.startsWith(path)
   }
   return (
     <nav

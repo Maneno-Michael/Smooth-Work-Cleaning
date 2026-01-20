@@ -1,3 +1,5 @@
+'use client'
+
 import React, { cloneElement } from 'react'
 import { motion } from 'framer-motion'
 import { Users, Heart, Shield, Award } from 'lucide-react'

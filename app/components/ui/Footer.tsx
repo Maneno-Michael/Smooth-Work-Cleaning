@@ -1,5 +1,6 @@
 import React from 'react'
-import { Link } from 'react-router-dom'
+// import { Link } from 'react-router-dom'
+import Link from 'next/link'
 import {
   Shirt,
   Facebook,
@@ -54,7 +55,7 @@ export function Footer() {
             <ul className="space-y-3">
               <li>
                 <Link
-                  to="/"
+                  href="/"
                   className="text-gray-400 hover:text-primary-400 transition-colors text-sm"
                 >
                   Home
@@ -62,7 +63,7 @@ export function Footer() {
               </li>
               <li>
                 <Link
-                  to="/services"
+                  href="/services"
                   className="text-gray-400 hover:text-primary-400 transition-colors text-sm"
                 >
                   Services
@@ -70,7 +71,7 @@ export function Footer() {
               </li>
               <li>
                 <Link
-                  to="/about"
+                  href="/about"
                   className="text-gray-400 hover:text-primary-400 transition-colors text-sm"
                 >
                   About Us
@@ -78,7 +79,7 @@ export function Footer() {
               </li>
               <li>
                 <Link
-                  to="/booking"
+                  href="/booking"
                   className="text-gray-400 hover:text-primary-400 transition-colors text-sm"
                 >
                   Book Now
@@ -86,7 +87,7 @@ export function Footer() {
               </li>
               <li>
                 <Link
-                  to="/contact"
+                  href="/contact"
                   className="text-gray-400 hover:text-primary-400 transition-colors text-sm"
                 >
                   Contact

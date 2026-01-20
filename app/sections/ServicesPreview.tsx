@@ -1,5 +1,8 @@
+'use client'
+
 import React from 'react'
-import { Link } from 'react-router-dom'
+// import { Link } from 'react-router-dom'
+import Link from 'next/link'
 import { motion } from 'framer-motion'
 import { Shirt, Layers, Wind, ArrowRight } from 'lucide-react'
 import { Card } from '../components/ui/Card'
@@ -79,7 +82,7 @@ export function ServicesPreview() {
                     {service.price}
                   </span>
                   <Link
-                    to="/services"
+                    href="/services"
                     className="text-sm font-medium text-gray-500 hover:text-primary-500 flex items-center transition-colors"
                   >
                     Learn more <ArrowRight className="h-4 w-4 ml-1" />
@@ -91,7 +94,7 @@ export function ServicesPreview() {
         </div>
 
         <div className="text-center">
-          <Link to="/services">
+          <Link href="/services">
             <Button variant="outline" size="lg">
               View All Services & Pricing
             </Button>

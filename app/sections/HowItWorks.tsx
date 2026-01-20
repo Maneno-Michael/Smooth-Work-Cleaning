@@ -1,3 +1,5 @@
+'use client'
+
 import React from 'react'
 import { motion } from 'framer-motion'
 import { Calendar, Truck, Sparkles, Home } from 'lucide-react'
